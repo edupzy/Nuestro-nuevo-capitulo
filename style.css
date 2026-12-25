@@ -1,0 +1,65 @@
+:root {
+  --wine: #70263b;
+  --wine-dark: #4d192a;
+  --rose: #dba8b5;
+  --cream: #f8f0e7;
+  --ink: #38232a;
+}
+* { box-sizing: border-box; }
+html { min-height: 100%; scroll-behavior: smooth; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--ink);
+  background: radial-gradient(ellipse at 12% 10%, #f5dce1 0, transparent 34%),
+              radial-gradient(ellipse at 90% 82%, #ead4c5 0, transparent 30%), var(--cream);
+  font-family: 'DM Sans', sans-serif;
+}
+.page-shell {
+  position: relative;
+  width: min(100% - 28px, 760px);
+  min-height: calc(100vh - 32px);
+  margin: 16px auto;
+  padding: clamp(24px, 6vw, 54px);
+  overflow: hidden;
+  border: 1px solid rgba(112,38,59,.16);
+  border-radius: 8px;
+  background: rgba(255,252,247,.78);
+  box-shadow: 0 18px 60px rgba(77,25,42,.12);
+}
+.paper-grain { position:absolute; inset:0; pointer-events:none; opacity:.15; background-image: radial-gradient(#8d6c62 .55px, transparent .55px); background-size: 7px 7px; }
+.intro, .gift, footer { position: relative; z-index: 1; }
+.intro { min-height: min(760px, calc(100vh - 130px)); display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; }
+.eyebrow, .track-label, .gift-header, footer { letter-spacing:.18em; font-size:.65rem; font-weight:700; }
+.eyebrow { color:var(--wine); margin:0 0 30px; }
+.bow { color:var(--wine); font-family:Georgia,serif; font-size:3.3rem; line-height:1; transform:rotate(-8deg); margin-bottom:12px; }
+h1 { margin:0; color:var(--wine-dark); font-family:'Playfair Display',serif; font-size:clamp(3.1rem, 11vw, 6rem); line-height:.98; font-weight:500; }
+h1 em { color:#a34d65; font-weight:500; }
+.intro-note { margin:24px 0 30px; color:#795966; font-family:'Playfair Display',serif; font-size:1.08rem; font-style:italic; }
+.open-button { border:0; border-radius:999px; padding:15px 28px; color:#fff8f1; background:var(--wine); font:600 .95rem 'DM Sans',sans-serif; box-shadow:0 8px 20px rgba(112,38,59,.2); cursor:pointer; transition:transform .2s, background .2s; }
+.open-button:hover { transform:translateY(-2px); background:var(--wine-dark); }
+.open-button span { margin-left:8px; font-size:1.1rem; }
+.tap-note { margin-top:14px; color:#9b7c83; font-size:.75rem; }
+.tiny-star { position:absolute; color:#b77a8c; font-size:1.6rem; }
+.star-one { left:8%; top:24%; }.star-two { right:9%; bottom:22%; font-size:2rem; }
+.hidden { display:none !important; }
+.gift { max-width:610px; margin:0 auto; animation:appear .7s ease both; }
+@keyframes appear { from {opacity:0; transform:translateY(12px)} to {opacity:1; transform:translateY(0)} }
+.gift-header { display:flex; justify-content:space-between; gap:12px; color:#986477; font-size:.58rem; margin:2px 0 18px; }
+.letter-frame { margin:0; padding:9px; background:#fffdf9; border:1px solid #e5d5d1; box-shadow:0 12px 32px rgba(77,25,42,.12); transform:rotate(-.35deg); }
+.letter-image { display:block; width:100%; height:auto; }
+.music-card { position:relative; display:grid; grid-template-columns:54px 1fr 20px; align-items:center; gap:14px; margin:28px 0 0; padding:17px; border:1px solid #e7d3d5; border-radius:12px; background:rgba(255,248,245,.9); }
+.record { width:52px; height:52px; border-radius:50%; display:grid; place-items:center; background:repeating-radial-gradient(circle, #3c2930 0 2px, #60404b 3px 4px); box-shadow:0 3px 8px #bda4a4; }
+.record span { width:13px; height:13px; border-radius:50%; background:#dba8b5; border:3px solid #f4d9df; }
+.track-label { color:#a16a7c; font-size:.52rem; margin:0 0 5px; }
+.track-title { margin:0; color:var(--wine-dark); font-family:'Playfair Display',serif; font-size:1.05rem; }
+.track-artist { margin:2px 0 0; color:#9a7d83; font-size:.78rem; }
+.music-heart { color:#a34d65; font-size:1.5rem; }
+audio { grid-column:1 / -1; width:100%; height:38px; margin-top:3px; accent-color:var(--wine); }
+.audio-hint { grid-column:1 / -1; margin:0; color:#947780; font-size:.7rem; }
+.closing { margin:26px 0 14px; text-align:center; color:#805568; font-family:'Playfair Display',serif; font-style:italic; font-size:1.05rem; }
+.closing span { color:#a34d65; }
+.replay-button { display:block; margin:0 auto; padding:9px 16px; border:1px solid #c99aa8; border-radius:999px; color:var(--wine); background:transparent; font:600 .78rem 'DM Sans',sans-serif; cursor:pointer; }
+footer { margin-top:28px; text-align:center; color:#b18e98; font-size:.53rem; }
+@media (max-width:480px) { .page-shell { width:min(100% - 16px,760px); margin:8px auto; padding:22px 16px; min-height:calc(100vh - 16px); } .intro { min-height:calc(100vh - 130px); } .gift-header { font-size:.49rem; } .music-card { gap:10px; padding:13px; } }
+@media (prefers-reduced-motion:reduce) { *,*::before,*::after { scroll-behavior:auto !important; animation-duration:.01ms !important; transition-duration:.01ms !important; } }
