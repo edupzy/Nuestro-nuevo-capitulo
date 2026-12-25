@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#6f2438">
+  <meta name="description" content="Un pequeño regalo para Aiden: nuestro siguiente capítulo.">
+  <title>Nuestro siguiente capítulo ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page-shell">
+    <div class="paper-grain" aria-hidden="true"></div>
+    <section class="intro" id="intro" aria-labelledby="main-title">
+      <p class="eyebrow">24 · 12 · 2026 &nbsp; ✦ &nbsp; un regalo para ti</p>
+      <div class="bow" aria-hidden="true">୨୧</div>
+      <h1 id="main-title">Nuestro siguiente<br><em>capítulo</em></h1>
+      <p class="intro-note">Hay cosas que merecen una nueva página.</p>
+      <button class="open-button" id="openButton" type="button">
+        Abrir mi regalo <span aria-hidden="true">♡</span>
+      </button>
+      <p class="tap-note">Hecho especialmente para Aiden</p>
+      <span class="tiny-star star-one" aria-hidden="true">✳</span>
+      <span class="tiny-star star-two" aria-hidden="true">✧</span>
+    </section>
+
+    <section class="gift hidden" id="gift" aria-label="Tu carta">
+      <header class="gift-header">
+        <span>PARA AIDEN</span>
+        <span>CON CARIÑO, SIEMPRE ♡</span>
+      </header>
+      <figure class="letter-frame">
+        <img src="assets/carta.png" alt="Carta titulada Nuestro siguiente capítulo" class="letter-image">
+      </figure>
+      <section class="music-card" aria-label="Canción de la carta">
+        <div class="record" aria-hidden="true"><span></span></div>
+        <div class="track-info">
+          <p class="track-label">UNA CANCIÓN PARA NOSOTROS</p>
+          <p class="track-title">Me and My Husband</p>
+          <p class="track-artist">Mitski</p>
+        </div>
+        <span class="music-heart" aria-hidden="true">♡</span>
+        <audio id="song" preload="metadata" controls>
+          <source src="assets/me-and-my-husband.mp3" type="audio/mpeg">
+          Tu navegador no puede reproducir este audio.
+        </audio>
+        <p class="audio-hint" id="audioHint">La canción comenzará al abrir el regalo. Si no suena, toca reproducir.</p>
+      </section>
+      <p class="closing">Por todos los recuerdos que todavía nos faltan. <span>♡</span></p>
+      <button class="replay-button" id="replayButton" type="button">Volver a escuchar ↻</button>
+    </section>
+    <footer>MADE WITH LOVE &nbsp;·&nbsp; 2026</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
